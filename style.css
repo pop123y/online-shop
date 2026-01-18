@@ -1,0 +1,75 @@
+body {
+  padding-top: 70px;
+  font-family: Arial, sans-serif;
+}
+
+/* Banner */
+.banner {
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+              url("https://via.placeholder.com/1200x500");
+  background-size: cover;
+  background-position: center;
+  padding: 120px 0;
+}
+
+/* Map */
+#map {
+  height: 250px;
+  margin-top: 15px;
+  border-radius: 10px;
+}
+  .map-title {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: white;
+  padding: 6px 14px;
+  font-weight: bold;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  z-index: 1000;
+  }
+
+/* McNester-style popup */
+.leaflet-popup-content-wrapper {
+  border-radius: 10px;
+  padding: 0;
+}
+
+.leaflet-popup-content {
+  margin: 0;
+}
+
+.popup-card {
+  padding: 10px 14px;
+  min-width: 220px;
+  font-family: Arial, sans-serif;
+}
+
+.popup-title {
+  font-weight: bold;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.popup-text {
+  font-size: 13px;
+  color: #333;
+}
+
+.popup-link a {
+  font-size: 13px;
+  color: #1a73e8;
+  text-decoration: none;
+}
+
+.popup-link a:hover {
+  text-decoration: underline;
+}
+
+
+/* Footer */
+footer p {
+  font-size: 14px;
+}
